@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Офис миграции</title>
+    <script>
+        function submitForm() {
+            alert("Заявка отправлена успешно! Спасибо за обращение в офис миграции.");
+            return false; // Evita el envío real para pruebas locales
+        }
+    </script>
+</head>
+<body>
+    <h1>Офис миграции</h1>
+    <img src="logo_migracion.jpg" alt="Логотип офиса миграции" style="display:block; margin:0 auto; width:300px; height:150px;">
+    <p>Заполните форму для подачи заявки на миграцию.</p>
+    
+    <table border="1" align="center">
+        <form onsubmit="return submitForm();">
+            <tr>
+                <td>Имя:</td>
+                <td><input type="text" name="imya" value="Иван"></td>
+            </tr>
+            <tr>
+                <td>Фамилия:</td>
+                <td><input type="text" name="familia" value="Иванов"></td>
+            </tr>
+            <tr>
+                <td>Дата рождения:</td>
+                <td><input type="text" name="data_rozhdeniya" value="01.01.1990"></td>
+            </tr>
+            <tr>
+                <td>Страна происхождения:</td>
+                <td>
+                    <select name="strana">
+                        <option value="Россия">Россия</option>
+                        <option value="Украина">Украина</option>
+                        <option value="Казахстан">Казахстан</option>
+                        <option value="Беларусь">Беларусь</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Тип визы:</td>
+                <td>
+                    <input type="radio" name="tip_vizy" value="Рабочая">Рабочая
+                    <input type="radio" name="tip_vizy" value="Студенческая" checked>Студенческая
+                    <input type="radio" name="tip_vizy" value="Туристическая">Туристическая
+                </td>
+            </tr>
+            <tr>
+                <td>Документы:</td>
+                <td>
+                    <input type="checkbox" name="pasport">Паспорт
+                    <input type="checkbox" name="foto" checked>Фото
+                    <input type="checkbox" name="spravka">Справка о доходах
+                </td>
+            </tr>
+            <tr>
+                <td>Комментарии:</td>
+                <td><textarea name="kommentarii" rows="4" cols="30">Введите дополнительные комментарии</textarea></td>
+            </tr>
+            <tr>
+                <td align="center"><input type="submit" value="Отправить заявку"></td>
+                <td align="center"><input type="reset" value="Очистить форму"></td>
+            </tr>
+        </form>
+    </table>
+</body>
+</html>
